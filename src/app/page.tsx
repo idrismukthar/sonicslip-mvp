@@ -56,7 +56,7 @@ export default function Home() {
           </div>
         ) : (
           <p className="text-lg opacity-80 max-w-[280px] leading-tight font-medium">
-            Turn your listening history into a designer boarding pass.
+            Turn your listening history into a boarding pass.
           </p>
         )}
       </div>
